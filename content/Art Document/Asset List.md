@@ -1,9 +1,7 @@
-**
-
-Asset List
-
-  
-
+---
+title: My Draft
+unlisted: true
+---
 ## Static Props
 
 - Decoration prop shelf (for each shelf palette)
@@ -19,17 +17,11 @@ Asset List
 - Speargun chamber
 
 - Speargun mount
-
-  
-
 ## Rigged Characters
 
 - Troll (Separate clothes and hat)
 
 - Shopping Cart
-
-  
-
 ## Animations
 
 - Directional lean 4x (Looping)
@@ -54,38 +46,16 @@ Asset List
 
 ## VFX
 
-- Collision sparks?
+- Collision sparks
 
-- Shelf highlight
-
+- Shelf highlights
   
+- Exhaust Smoke
 
-## Level Components
-
-| Item Number | Item | Completed |
-| ----------- | ---- | --------- |
-| 1.          |      |           |
-| 2.          |      |           |
-| 3.          |      |           |
-| 4.          |      |           |
-| 5.          |      |           |
-| 6.          |      |           |
-| 7.          |      |           |
-| 8.          |      |           |
-| 9.          |      |           |
-| 10.         |      |           |
-| 11.         |      |           |
-| 12.         |      |           |
-| 13.         |      |           |
-| 14.         |      |           |
-| 15.         |      |           |
-| 16.         |      |           |
-| 17.         |      |           |
-| 18.         |      |           |
-| 19.         |      |           |
-| 20.         |      |           |
-
-  
+- Hit Particles
+	- Wood
+	- Metal
+	- Food
 
 ## Tiling Materials
 
@@ -99,29 +69,28 @@ Asset List
 
 ## Item list 
 
-
-| Item Number | Item                          | Completed |
-| ----------- | ----------------------------- | --------- |
-| 1.          | Bunch of Bannas               |           |
-| 2.          | Onions                        |           |
-| 3.          | Tomatos                       |           |
-| 4.          | Bunch Green Beans             |           |
-| 5.          | Broccoli                      |           |
-| 6.          | Bell Peppers (varying colors) |           |
-| 7.          | Carrots                       |           |
-| 8.          | Patatoes                      |           |
-| 9.          | Watermellons                  |           |
-| 10.         | Apple                         |           |
-| 11.         | Grapes                        |           |
-| 12.         | Mushrooms                     |           |
-| 13.         | Baguettes                     |           |
-| 14.         | Bagels                        |           |
-| 15.         | Doughnuts                     |           |
-| 16.         | Pie                           |           |
-| 17.         | Hoggie Roles                  |           |
-| 18.         | Lemon Square                  |           |
-| 19.         | Muffin                        |           |
-| 20.         | Cookie                        |           |
+| Item Number | Item                          | Modeled | Textured |
+| ----------- | ----------------------------- | ------- | -------- |
+| 1.          | Bunch of Bannas               | Yes     | No       |
+| 2.          | Onions                        | Yes     | No       |
+| 3.          | Tomatos                       | Yes     | Yes      |
+| 4.          | Bunch Green Beans             | No      | No       |
+| 5.          | Pumpkin                       | Yes     | No       |
+| 6.          | Bell Peppers (varying colors) | Yes     | No       |
+| 7.          | Carrots                       | No      | No       |
+| 8.          | Patatoes                      | No      | No       |
+| 9.          | Watermellons                  | Yes     | No       |
+| 10.         | Apple                         | No      | No       |
+| 11.         | Eggplant                      | Yes     | No       |
+| 12.         | Mushrooms                     | No      | No       |
+| 13.         | Baguettes                     | No      | No       |
+| 14.         | Bagels                        | No      | No       |
+| 15.         | Doughnuts                     | No      | No       |
+| 16.         | Pie                           | Yes     | Yes      |
+| 17.         | Croissant                     | Yes     | Yes      |
+| 18.         | Lemon Square                  | No      | No       |
+| 19.         | Muffin                        | No      | No       |
+| 20.         | Cookie                        | No      | No       |
 
 
 

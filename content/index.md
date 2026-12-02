@@ -17,9 +17,9 @@ The game will support up to 4 players in a local split screen environment. The o
 [[Game loops]]
 [[Player motivation and progression]]
 
-## Features
+## Systems
 
-These are some of the main/core features of trolly trolls
+These are some of the main/core systems of trolly trolls
 
 [[Shopping Trolly]]
 [[Collection System]]
@@ -30,12 +30,3 @@ These are some of the main/core features of trolly trolls
 
 [[Additional Files/Templates/Feature template/Feature template]]
 
-## Content
-
-This is the content of your game. They’re things that can change depending on where the player is at in the game. Depending on the type of game you’re making you might not need all of these pages or they might look very different.
-
-[[Narrative summary]]
-
-[[Characters]]
-
-[[Level summaries]]

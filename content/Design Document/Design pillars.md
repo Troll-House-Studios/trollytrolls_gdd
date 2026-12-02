@@ -1,8 +1,8 @@
 # Design pillars
 
-**Repeatability**
-
-The player should not just be bored. There should constantly be a difference in a games.  A players game should never be the same as the last whether its items,  maps or enhancments.
+**Replayability**
+When it comes to the focus of the game we want the player to constantly want to come back and play another round/game as our core gameplay loop will be 10-15 minutes tops.
+ 
 
 **Competition**
 
