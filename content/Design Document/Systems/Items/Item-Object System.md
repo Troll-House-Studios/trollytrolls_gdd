@@ -1,49 +1,39 @@
-# Feature template
-
 # Context
 
-Write a sentence or two about why this feature is necessary and how it came to be.
-
-## Hypothesis
-
-What is the impact this feature is going to have on the player? How does it link to your design pillars?
-
-## Measuring success
-
-Write down how you are going to test that this feature works. What metrics are you looking out for (if you’re using analytics)? What behavior are you expecting (if you’re doing playtesting)?
+Items are the groceries the players are collecting. They are physical objects that bounce around in the cart, can fall out, and make the cart heavier, which ties collecting into how the cart drives.
 
 # Design
 
-## Summary
+## Systems
 
-Write down a summary of how the feature works. Include images or sketches if you have any.
+  * **Groceries**
+      * Each item is a real grocery like a croissant, pie, tart, tomato, pumpkin or bell pepper.
+      * Each item has its own size and weight. A pumpkin is big and heavy, a tomato is small and light.
 
-## User journey
+  * **Items in the Cart**
+      * Grabbed items drop into the player's cart and stay there as physical objects.
+      * The heavier the cart, the slower its top speed, but the faster it goes downhill (see [[Shopping Trolly]]).
+      * Items stay in the cart during tricks. Crashing or landing badly makes items fall out.
+      * Items that fall out can be picked up by anyone.
 
-Sketch out screens of what the player will see and do, step by step.
-
-## Flow
-
-Create a flow diagram of how the feature works.
+  * **Special Items (future)**
+      * Items can be given extra behaviors later without making a whole new system.
 
 ## Values
 
-If this is a feature that has values attached to it then define them here.
+  **Weight** - How heavy each item is, which slows down the cart.
 
-Add a link to your [machinations](https://machinations.io/) diagram if you have one.
-
-For example:
-
-[[Resources produced by chopping trees]]
+  **Size** - How much space each item takes up in the cart.
 
 ## Edge cases
 
-Are there any situations where this feature needs to behave a little bit differently?
+  - Items should never push the cart around from inside the basket.
+  - An item that falls out of the world should not be lost for good.
 
 # Research and testing
 
-How are you going to test this feature at different stages of development?
-
-For example:
-
-[[Additional Files/Templates/Feature template/Testing plan]]
+| Stage of development | Type of testing      | Comments |
+| -------------------- | -------------------- | -------- |
+| Concept              | User interviews      |          |
+| Prototype            | Internal playtesting |          |
+| Build                | External playtesting |          |

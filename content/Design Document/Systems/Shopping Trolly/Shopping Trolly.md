@@ -31,7 +31,7 @@ This will be a shopping cart that will be built with a rigidbody 3d. The goal of
       * Trick data is read-only at runtime. The current rotation progress is stored on the cart, not on the resource.
 
   * **Self Righting**
-      * If a player does not flip their cart back properly after a set amount of time, the cart will flip back over soit can drive again.
+      * If a player does not flip their cart back properly after a set amount of time, the cart will flip back over so it can drive again.
       * Flip type: The cart will rotate back to its drivable state
 
 ## Inputs

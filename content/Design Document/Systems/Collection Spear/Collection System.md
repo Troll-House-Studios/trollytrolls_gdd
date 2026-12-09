@@ -1,5 +1,3 @@
-# Feature template
-
 # Context
 
 This is one of the core mechanics for trolly trolls. It is what will allow the differing players to be able grab items around the level and from each other.
@@ -11,38 +9,50 @@ This system should be fluid and  not add to the mental load while a player is dr
 ## Measuring success
 
 This feature is successful if the player is able to drive and shoot without have a mental stutter trying to know what mechanic they need to press
+
 # Design
 
-## Summary
+## Systems
 
-Write down a summary of how the feature works. Include images or sketches if you have any.
+  * **Aiming**
+      * The spear sits on the cart and can aim in any direction, separate from where the cart is driving.
+      * An indicator around the cart shows where the spear is pointing.
 
-## User journey
+  * **Shooting**
+      * The spear head fires out on a chain, then pulls back to the cart.
+      * It pulls back early if it hits something.
+      * Players can keep driving while the spear is out, so they can shoot while passing a shelf.
 
-Sketch out screens of what the player will see and do, step by step.
+  * **Grabbing Items**
+      * Hitting a shelf that has an item ready grabs that item.
+      * The item rides back on the spear head and drops into the cart.
+      * The spear can only carry one item at a time.
 
-## Flow
+  * **Stealing (planned)**
+      * Hitting another player with the spear will let you take an item from their cart.
 
-Create a flow diagram of how the feature works.
+## Inputs
+
+| Action | Controller  | Keyboard         |
+| ------ | ----------- | ---------------- |
+| Aiming | Right Stick | Mouse location   |
+| Shoot  | Left Bumper | Left Mouse Click |
 
 ## Values
 
-If this is a feature that has values attached to it then define them here.
+  **Range** - How far the spear reaches.
 
-Add a link to your [machinations](https://machinations.io/) diagram if you have one.
-
-For example:
-
-[[Resources produced by chopping trees]]
+  **Speed** - How fast the spear shoots out and pulls back.
 
 ## Edge cases
 
-Are there any situations where this feature needs to behave a little bit differently?
+  - Hitting a wall or anything that isn't a shelf or a player pulls the spear back with nothing.
+  - If the cart crashes while the spear is pulling back, the item should still end up in the cart.
 
 # Research and testing
 
-How are you going to test this feature at different stages of development?
-
-For example:
-
-[[Design Document/Features/Shopping Trolly/Testing plan]]
+| Stage of development | Type of testing      | Comments |
+| -------------------- | -------------------- | -------- |
+| Concept              | User interviews      |          |
+| Prototype            | Internal playtesting |          |
+| Build                | External playtesting |          |
